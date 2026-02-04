@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tisha's Sugar & Sparkle Cupcakes</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ffe6f2, #fff0f7);
+      color: #4a2c2a;
+      overflow-x: hidden;
+    }
+
+    header {
+      text-align: center;
+      padding: 4rem 2rem;
+      background: radial-gradient(circle at top, #fff, #ffd6ea);
+      position: relative;
+    }
+
+    header h1 {
+      font-family: 'Pacifico', cursive;
+      font-size: 3.5rem;
+      color: #ff4fa3;
+      text-shadow: 0 0 8px rgba(255, 79, 163, 0.6);
+    }
+
+    header p {
+      margin-top: 1rem;
+      font-size: 1.2rem;
+    }
+
+    section {
+      padding: 3rem 2rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .cupcake-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 2rem;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 20px;
+      padding: 1.5rem;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(255, 105, 180, 0.25);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(120deg, transparent 30%, rgba(255,255,255,0.8), transparent 70%);
+      transform: translateX(-100%);
+    }
+
+    .card:hover::after {
+      animation: sparkle 1.2s ease-in-out;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0 15px 35px rgba(255, 105, 180, 0.45);
+    }
+
+    .card h3 {
+      margin-top: 1rem;
+      color: #ff4fa3;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      margin-top: 0.5rem;
+    }
+
+    .emoji {
+      font-size: 3rem;
+      filter: drop-shadow(0 0 6px rgba(255, 79, 163, 0.5));
+    }
+
+    .cta {
+      text-align: center;
+      margin-top: 3rem;
+    }
+
+    .cta button {
+      background: linear-gradient(135deg, #ff4fa3, #ff85c1);
+      border: none;
+      color: white;
+      font-size: 1.1rem;
+      padding: 0.8rem 2rem;
+      border-radius: 30px;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(255, 79, 163, 0.4);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .cta button:hover {
+      transform: scale(1.08);
+      box-shadow: 0 12px 30px rgba(255, 79, 163, 0.6);
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background: #ffd6ea;
+      font-size: 0.9rem;
+    }
+
+    @keyframes sparkle {
+      0% { transform: translateX(-100%); }
+      100% { transform: translateX(100%); }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Tisha's Sugar & Sparkle Cupcakes</h1>
+    <p>Where every bite is fluffy, sweet, and a little magical ✨</p>
+  </header>
+
+  <section>
+    <h2 style="text-align:center; margin-bottom:2rem;">Our Fan Favorites</h2>
+    <div class="cupcake-grid">
+      <div class="card">
+        <div class="emoji">🧁</div>
+        <h3>Vanilla Dream</h3>
+        <p>Classic vanilla cupcake topped with whipped buttercream and sugar sparkles.</p>
+      </div>
+      <div class="card">
+        <div class="emoji">🍓</div>
+        <h3>Strawberry Kiss</h3>
+        <p>Fresh strawberry cake with pink frosting and a fruity finish.</p>
+      </div>
+      <div class="card">
+        <div class="emoji">🍫</div>
+        <h3>Chocolate Fantasy</h3>
+        <p>Rich chocolate cupcake with silky chocolate ganache.</p>
+      </div>
+      <div class="card">
+        <div class="emoji">🌈</div>
+        <h3>Unicorn Sprinkle</h3>
+        <p>Rainbow sponge, vanilla frosting, and a shower of magical sprinkles.</p>
+      </div>
+    </div>
+
+    <div class="cta">
+      <button>Order Some Magic</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Sugar & Sparkle Cupcakes · Made with love, butter, and glitter 💖</p>
+  </footer>
+
+</body>
+</html>
